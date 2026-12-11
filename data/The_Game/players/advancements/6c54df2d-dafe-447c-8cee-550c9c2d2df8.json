@@ -3640,5 +3640,11 @@
     },
     "done": true
   },
+  "minecraft:nether/distract_piglin": {
+    "criteria": {
+      "distract_piglin": "2026-12-11 04:15:12 +0000"
+    },
+    "done": true
+  },
   "DataVersion": 5023
 }
